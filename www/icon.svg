@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1746c9"/>
+  <rect x="92" y="132" width="328" height="248" rx="34" fill="#ffffff"/>
+  <rect x="132" y="176" width="132" height="28" rx="14" fill="#e4ebff"/>
+  <text x="256" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="88" font-weight="800" fill="#1746c9">EN</text>
+  <rect x="180" y="324" width="152" height="20" rx="10" fill="#ffcf33"/>
+</svg>

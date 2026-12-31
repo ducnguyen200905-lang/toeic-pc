@@ -1,0 +1,19 @@
+{
+  "name": "TOEIC - DUC",
+  "short_name": "TOEIC DUC",
+  "description": "Luyện TOEIC theo 7 part, học từ vựng bằng thẻ bài hai mặt Anh – Việt và thi thử có tính giờ.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1746c9",
+  "theme_color": "#1746c9",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

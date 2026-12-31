@@ -1,0 +1,100 @@
+/* =========================================================
+   PART 5, 6, 7 — Tự soạn theo phong cách TOEIC, không sao chép đề ETS.
+   Trong mỗi câu, đáp án ĐÚNG luôn viết đầu tiên; trang sẽ tự trộn thứ tự.
+   ========================================================= */
+
+/* [dạng câu, câu có chỗ trống ___, [đúng, sai, sai, sai], bản dịch, giải thích] */
+const PART5=[
+ ['pos',"The marketing team made a quick ___ about the new logo.",["decision","decide","decisive","decisively"],"Nhóm marketing đã đưa ra quyết định nhanh về logo mới.","Sau “a + tính từ (quick)” cần danh từ → decision."],
+ ['pos',"Please read the instructions ___ before using the machine.",["carefully","careful","care","caring"],"Vui lòng đọc kỹ hướng dẫn trước khi dùng máy.","Bổ nghĩa cho động từ “read” → trạng từ carefully."],
+ ['pos',"Our new software is very ___ for small businesses.",["useful","use","usefully","user"],"Phần mềm mới của chúng tôi rất hữu ích cho doanh nghiệp nhỏ.","Sau “is very” cần tính từ → useful."],
+ ['pos',"The company is looking for an ___ accountant.",["experienced","experience","experiences","experiencing"],"Công ty đang tìm một kế toán có kinh nghiệm.","Đứng trước danh từ “accountant” cần tính từ → experienced (có kinh nghiệm)."],
+ ['pos',"Ms. Tran will ___ the winners at the end of the event.",["announce","announcement","announcer","announcing"],"Cô Tran sẽ công bố người thắng cuộc vào cuối sự kiện.","Sau “will” là động từ nguyên mẫu → announce."],
+ ['pos',"Customer ___ is our most important goal.",["satisfaction","satisfy","satisfied","satisfactorily"],"Sự hài lòng của khách hàng là mục tiêu quan trọng nhất của chúng tôi.","Chủ ngữ của “is” cần danh từ: customer satisfaction."],
+ ['pos',"Sales have increased ___ since the store moved downtown.",["significantly","significant","significance","signify"],"Doanh số đã tăng đáng kể từ khi cửa hàng chuyển vào trung tâm.","Bổ nghĩa cho “have increased” → trạng từ significantly."],
+ ['tense',"Mr. Lopez ___ the report yesterday afternoon.",["submitted","submits","will submit","has submitted"],"Anh Lopez đã nộp báo cáo chiều hôm qua.","“yesterday afternoon” là thời điểm đã qua → quá khứ đơn. Không dùng “has submitted” với yesterday."],
+ ['tense',"The new office ___ next Monday.",["will open","opened","has opened","was opening"],"Văn phòng mới sẽ mở cửa vào thứ Hai tới.","“next Monday” → tương lai."],
+ ['tense',"Ms. Hoang ___ for this company since 2015.",["has worked","works","is working","will work"],"Cô Hoang làm việc cho công ty này từ năm 2015.","“since + mốc thời gian” → hiện tại hoàn thành."],
+ ['tense',"All orders ___ within two business days.",["are shipped","ship by","shipping","have shipping"],"Mọi đơn hàng được gửi đi trong vòng hai ngày làm việc.","Đơn hàng “được gửi” → bị động: are + V3."],
+ ['tense',"The staff meeting ___ every Tuesday at nine o'clock.",["begins","begin","beginning","to begin"],"Cuộc họp nhân viên bắt đầu lúc chín giờ mỗi thứ Ba.","“every Tuesday” → hiện tại đơn; chủ ngữ số ít “meeting” → begins."],
+ ['tense',"The manager asked the team ___ overtime this week.",["to work","working","worked","works"],"Quản lý yêu cầu nhóm làm thêm giờ tuần này.","ask someone TO do something."],
+ ['tense',"Thank you for ___ to our survey.",["responding","respond","responded","responds"],"Cảm ơn bạn đã trả lời khảo sát của chúng tôi.","Sau giới từ “for” động từ thêm -ing."],
+ ['tense',"If you ___ any questions, please contact our office.",["have","had","will have","having"],"Nếu bạn có câu hỏi, vui lòng liên hệ văn phòng chúng tôi.","Điều kiện có thể xảy ra: If + hiện tại đơn."],
+ ['prep',"The conference will be held ___ October 12.",["on","in","at","to"],"Hội nghị sẽ được tổ chức vào ngày 12 tháng 10.","Ngày cụ thể dùng “on”. Tháng/năm dùng “in”, giờ dùng “at”."],
+ ['prep',"Please return the form ___ Friday at the latest.",["by","until","since","during"],"Vui lòng gửi lại mẫu đơn chậm nhất là thứ Sáu.","“by” = trước hạn chót. “until” = kéo dài đến lúc đó."],
+ ['prep',"The store is located ___ the bank and the post office.",["between","among","into","during"],"Cửa hàng nằm giữa ngân hàng và bưu điện.","between A and B."],
+ ['prep',"___ the holiday season, the shop stays open until ten.",["During","While","Because","Although"],"Trong mùa lễ, cửa hàng mở cửa đến mười giờ.","Sau chỗ trống là cụm danh từ → giới từ During. “While” cần mệnh đề có động từ."],
+ ['prep',"Employees must register ___ the training course online.",["for","at","of","from"],"Nhân viên phải đăng ký khóa đào tạo trên mạng.","Cụm cố định: register for."],
+ ['prep',"The picnic was canceled ___ the rain.",["because of","because","although","so"],"Buổi dã ngoại bị hủy vì mưa.","“because of + danh từ”; “because + mệnh đề”."],
+ ['conj',"___ the hotel was expensive, the service was poor.",["Although","Because","Despite","So"],"Mặc dù khách sạn đắt tiền, dịch vụ lại kém.","Hai ý trái ngược, sau chỗ trống là mệnh đề → Although. “Despite” đi với danh từ."],
+ ['conj',"You can pay by credit card ___ in cash.",["or","but","so","nor"],"Bạn có thể trả bằng thẻ tín dụng hoặc tiền mặt.","Lựa chọn giữa hai cách → or."],
+ ['conj',"The printer is broken, ___ we need to call a technician.",["so","or","because","although"],"Máy in bị hỏng nên chúng ta cần gọi kỹ thuật viên.","Nguyên nhân → kết quả: so."],
+ ['conj',"Both the manager ___ her assistant attended the workshop.",["and","or","but","nor"],"Cả quản lý lẫn trợ lý của cô ấy đều dự buổi tập huấn.","Cặp cố định: both … and …"],
+ ['conj',"Please turn off the lights ___ you leave the office.",["before","during","until","despite"],"Vui lòng tắt đèn trước khi rời văn phòng.","Hành động tắt đèn xảy ra trước, sau đó là mệnh đề “you leave”."],
+ ['pron',"Ms. Reed finished the entire project by ___.",["herself","she","her","hers"],"Cô Reed tự mình hoàn thành toàn bộ dự án.","by + đại từ phản thân = tự mình."],
+ ['pron',"All employees should wear ___ name badges at work.",["their","they","them","theirs"],"Mọi nhân viên nên đeo bảng tên của mình khi làm việc.","Trước danh từ “name badges” cần tính từ sở hữu → their."],
+ ['pron',"The customer ___ called this morning wants a refund.",["who","which","whose","what"],"Người khách gọi sáng nay muốn được hoàn tiền.","Thay cho người và làm chủ ngữ của “called” → who."],
+ ['comp',"This laptop is ___ than the previous model.",["lighter","light","lightest","more light"],"Chiếc laptop này nhẹ hơn mẫu trước.","Có “than” → so sánh hơn; tính từ ngắn thêm -er."],
+ ['comp',"Mr. Patel is the ___ experienced engineer on our team.",["most","more","much","very"],"Anh Patel là kỹ sư có nhiều kinh nghiệm nhất trong nhóm chúng tôi.","“the ___ … on our team” → so sánh nhất: the most."],
+ ['word',"The restaurant does not ___ reservations on weekends.",["accept","expect","except","access"],"Nhà hàng không nhận đặt bàn vào cuối tuần.","accept reservations = nhận đặt bàn. “except” (ngoại trừ) nghe gần giống nhưng khác nghĩa."],
+ ['word',"We offer a full ___ if you are not happy with the product.",["refund","receipt","budget","salary"],"Chúng tôi hoàn tiền đầy đủ nếu bạn không hài lòng với sản phẩm.","full refund = hoàn tiền toàn bộ."],
+ ['word',"The flight was ___ for two hours because of fog.",["delayed","deleted","arranged","invited"],"Chuyến bay bị hoãn hai tiếng vì sương mù.","delay = hoãn, trễ."],
+ ['word',"Applicants must have at least three years of work ___.",["experience","experiment","experts","expense"],"Ứng viên phải có ít nhất ba năm kinh nghiệm làm việc.","work experience = kinh nghiệm làm việc. “experiment” là thí nghiệm."],
+ ['word',"Please ___ your seat belt before the plane takes off.",["fasten","attend","borrow","deliver"],"Vui lòng thắt dây an toàn trước khi máy bay cất cánh.","fasten a seat belt = thắt dây an toàn."]
+];
+
+/* text dùng {1} {2} {3} {4} cho chỗ trống */
+const PART6=[
+ {id:'p6-01',type:'Email',title:"Subject: Office kitchen",
+  text:"Dear staff,\n\nThe kitchen on the second floor will be closed {1} Monday to Wednesday next week. Workers will replace the old refrigerator and {2} the walls.\n\nDuring this time, you may use the kitchen on the fourth floor. {3}\n\nWe are sorry for any {4}. Thank you for your patience.\n\nLinda Cho\nOffice Manager",
+  vi:"Gửi toàn thể nhân viên, nhà bếp ở tầng hai sẽ đóng cửa từ thứ Hai đến thứ Tư tuần sau. Thợ sẽ thay tủ lạnh cũ và sơn tường. Trong thời gian này, mọi người có thể dùng nhà bếp ở tầng bốn. Bếp đó có lò vi sóng và máy pha cà phê. Chúng tôi xin lỗi vì sự bất tiện và cảm ơn mọi người đã kiên nhẫn.",
+  qs:[['prep',["from","at","between","since"],"Cặp cố định: from … to … (từ … đến …)."],
+   ['tense',["paint","painting","painted","paints"],"“will replace … and ___” → hai động từ song song, cùng nguyên mẫu sau will."],
+   ['flow',["It has a microwave and a coffee machine.","The elevator was repaired last year.","Please send me your job application.","Lunch was delicious, thank you."],"Câu trước nói về bếp tầng bốn; “It” thay cho bếp đó và mô tả thêm."],
+   ['pos',["inconvenience","inconvenient","inconveniently","convenient"],"Sau “any” cần danh từ → inconvenience (sự bất tiện)."]]},
+ {id:'p6-02',type:'Quảng cáo',title:"Sunny Day Fitness",
+  text:"Do you want to get healthy this year? Sunny Day Fitness is now {1} new members a special price. Join before January 31 {2} pay only $20 a month.\n\nOur gym has modern equipment and friendly trainers. {3} You can choose from yoga, swimming, and dance.\n\nTo learn more, visit our Web site or {4} by our front desk any day of the week.",
+  vi:"Bạn muốn khỏe mạnh hơn trong năm nay? Sunny Day Fitness đang dành cho hội viên mới một mức giá đặc biệt. Đăng ký trước ngày 31 tháng 1 và chỉ trả 20 đô la mỗi tháng. Phòng tập có thiết bị hiện đại và huấn luyện viên thân thiện. Chúng tôi cũng có các lớp học nhóm mỗi ngày. Bạn có thể chọn yoga, bơi và nhảy. Để biết thêm, hãy vào trang web hoặc ghé quầy lễ tân bất kỳ ngày nào trong tuần.",
+  qs:[['tense',["offering","offered","offers","offer"],"“is now ___” → hiện tại tiếp diễn: is offering."],
+   ['conj',["and","but","because","or"],"Hai hành động nối tiếp: đăng ký và chỉ trả 20 đô la."],
+   ['flow',["We also have group classes every day.","The parking lot is closed today.","Our trainers are looking for new jobs.","Payment was received last week."],"Câu sau liệt kê yoga, bơi, nhảy → câu trước phải giới thiệu các lớp học."],
+   ['word',["stop","look","call","turn"],"stop by = ghé qua."]]},
+ {id:'p6-03',type:'Thư',title:"To: Mr. James Carter",
+  text:"Dear Mr. Carter,\n\nThank you for your interest in the position of sales assistant. We were very {1} with your résumé, and we would like to invite you to an interview.\n\nThe interview will take place on Thursday, March 5, at 10 a.m. {2} our main office. {3} If this time is not convenient, please let us know as {4} as possible.\n\nSincerely,\nHelen Wu\nHuman Resources",
+  vi:"Kính gửi ông Carter, cảm ơn ông đã quan tâm đến vị trí trợ lý bán hàng. Chúng tôi rất ấn tượng với hồ sơ của ông và muốn mời ông đến phỏng vấn. Buổi phỏng vấn diễn ra lúc 10 giờ sáng thứ Năm ngày 5 tháng 3 tại văn phòng chính. Xin mang theo hai thư giới thiệu. Nếu thời gian này không tiện, vui lòng báo cho chúng tôi càng sớm càng tốt.",
+  qs:[['pos',["impressed","impressive","impression","impressively"],"Người cảm thấy ấn tượng → tính từ đuôi -ed: be impressed with."],
+   ['prep',["at","to","for","of"],"Địa điểm cụ thể → at our main office."],
+   ['flow',["Please bring two letters of reference.","You started working here in May.","The position has already been filled.","Our sales were high last year."],"Đang nói về buổi phỏng vấn → hợp lý nhất là dặn ứng viên mang giấy tờ."],
+   ['word',["soon","fast","early","long"],"Cụm cố định: as soon as possible."]]}
+];
+
+/* docs: các văn bản; qs: [dạng, câu hỏi, [đúng, …], giải thích] */
+const PART7=[
+ {id:'p7-01',docs:[{type:'Thông báo',title:"Notice to Library Visitors",text:"The Oakville Public Library will close early, at 3 p.m., on Friday, May 8, so that our staff can attend a training session.\n\nBooks can still be returned after closing time. Please use the drop box next to the front entrance.\n\nRegular hours will resume on Saturday, May 9."}],
+  vi:"Thư viện công cộng Oakville sẽ đóng cửa sớm lúc 3 giờ chiều thứ Sáu ngày 8 tháng 5 để nhân viên dự buổi đào tạo. Sách vẫn có thể trả sau giờ đóng cửa, hãy dùng hộp trả sách cạnh cửa trước. Giờ mở cửa bình thường trở lại vào thứ Bảy ngày 9 tháng 5.",
+  qs:[['detail',"Why will the library close early on May 8?",["For staff training","For a holiday","For building repairs","For a book sale"],"“so that our staff can attend a training session”."],
+   ['detail',"What can visitors do after 3 p.m. on May 8?",["Return books","Borrow books","Attend a class","Use a computer"],"“Books can still be returned after closing time” bằng hộp trả sách."]]},
+ {id:'p7-02',docs:[{type:'Tin nhắn',title:"Text message chain",text:"Nina Patel (9:12 A.M.)\nHi, Carlos. I'm still on the train. There's a problem on the line, and we aren't moving.\n\nCarlos Ruiz (9:13 A.M.)\nOh no. The clients from Tokyo will be here at 9:30.\n\nNina Patel (9:14 A.M.)\nI know. Could you start the meeting without me? The slides are in our shared folder.\n\nCarlos Ruiz (9:15 A.M.)\nNo problem. I've seen them already. I'll begin with the product demonstration.\n\nNina Patel (9:16 A.M.)\nThank you! I should be there by ten."}],
+  vi:"Nina vẫn ở trên tàu vì tuyến tàu gặp sự cố. Carlos nói khách hàng từ Tokyo sẽ đến lúc 9:30. Nina nhờ Carlos bắt đầu họp mà không cần chờ cô, slide có trong thư mục chung. Carlos đồng ý, anh đã xem slide và sẽ bắt đầu bằng phần giới thiệu sản phẩm. Nina dự kiến đến trước 10 giờ.",
+  qs:[['main',"What is Ms. Patel's problem?",["She will be late.","She lost her slides.","She missed a flight.","She forgot a client's name."],"Tàu không chạy, cô ấy không đến kịp 9:30."],
+   ['infer',"At 9:15 A.M., what does Mr. Ruiz mean when he writes, “No problem”?",["He can start the meeting.","The train is moving again.","The clients have canceled.","He repaired a machine."],"Anh ấy trả lời câu nhờ ngay trước đó: “Could you start the meeting without me?”"],
+   ['next',"What will Mr. Ruiz do first at the meeting?",["Demonstrate a product","Introduce Ms. Patel","Serve breakfast","Sign a contract"],"“I'll begin with the product demonstration.”"]]},
+ {id:'p7-03',docs:[{type:'Quảng cáo việc làm',title:"Front Desk Clerk – Harbor View Hotel",text:"Harbor View Hotel is seeking a friendly front desk clerk to join our team.\n\nDuties:\n• Welcome guests and answer phone calls\n• Take reservations\n• Handle payments\n\nRequirements:\n• At least one year of customer service experience\n• Good spoken English; a second language is a plus\n• Must be able to work weekends\n\nWe offer a competitive salary, free meals during shifts, and two weeks of paid vacation. To apply, e-mail your résumé to jobs@harborview.example by June 15."}],
+  vi:"Khách sạn Harbor View tìm nhân viên lễ tân thân thiện. Công việc: đón khách, trả lời điện thoại, nhận đặt phòng, xử lý thanh toán. Yêu cầu: ít nhất một năm kinh nghiệm dịch vụ khách hàng, nói tiếng Anh tốt (biết thêm ngôn ngữ thứ hai là lợi thế), làm được cuối tuần. Quyền lợi: lương cạnh tranh, bữa ăn miễn phí trong ca, hai tuần nghỉ phép có lương. Gửi hồ sơ qua email trước ngày 15 tháng 6.",
+  qs:[['detail',"What is required for the job?",["Weekend availability","A second language","A college degree","Hotel experience"],"“Must be able to work weekends”. Ngôn ngữ thứ hai chỉ là lợi thế (a plus), kinh nghiệm cần là dịch vụ khách hàng nói chung."],
+   ['detail',"What is NOT mentioned as a benefit?",["Free hotel stays","Meals","Paid vacation","A competitive salary"],"Câu hỏi NOT: đối chiếu từng lựa chọn. Bữa ăn, nghỉ phép, lương đều có; ở khách sạn miễn phí thì không."],
+   ['syn',"The word “seeking” in paragraph 1 is closest in meaning to",["looking for","leaving","training","paying"],"seek = tìm kiếm = look for."]]},
+ {id:'p7-04',docs:[{type:'Bài báo',title:"Local Bakery to Expand",text:"MILTON (April 3) – Rose's Bakery, a favorite in downtown Milton for more than twenty years, will open a second location this summer. The new shop will be on Lake Road, near the university.\n\nOwner Rose Bennett said that she had not planned to expand. “But so many students asked us to open closer to campus,” she explained. “Finally, I said yes.”\n\nThe Lake Road shop will be larger than the original and will include a seating area with free Internet access. It will also serve sandwiches, which are not sold at the downtown location.\n\nMs. Bennett plans to hire ten new employees. Interested people can pick up an application at the downtown shop."}],
+  vi:"Tiệm bánh Rose's, được yêu thích ở trung tâm Milton hơn hai mươi năm, sẽ mở cơ sở thứ hai vào mùa hè này trên đường Lake, gần trường đại học. Chủ tiệm Rose Bennett nói bà vốn không định mở rộng, nhưng quá nhiều sinh viên đề nghị nên bà đồng ý. Cơ sở mới lớn hơn, có chỗ ngồi và mạng miễn phí, bán thêm bánh mì kẹp mà tiệm ở trung tâm không có. Bà dự định tuyển mười nhân viên mới; ai quan tâm có thể lấy đơn ở tiệm trung tâm.",
+  qs:[['main',"What is the article mainly about?",["The opening of a new shop","The history of a university","A cooking competition","A change of ownership"],"Tiêu đề và câu đầu đều nói về việc mở cơ sở thứ hai."],
+   ['detail',"Why did Ms. Bennett decide to expand?",["Students requested it.","The rent was low.","Her first shop closed.","She won a prize."],"“so many students asked us to open closer to campus”."],
+   ['infer',"What is suggested about the downtown shop?",["It does not sell sandwiches.","It has free Internet access.","It is larger than the new shop.","It is near the university."],"“sandwiches, which are not sold at the downtown location”. Các lựa chọn khác nói về cơ sở mới."]]},
+ {id:'p7-05',docs:[{type:'Lịch hội thảo',title:"Small Business Day – Saturday, September 14",text:"9:00  Opening Talk – Main Hall\n10:00  Writing a Business Plan – Room 1 (Paul Ito)\n11:00  Online Marketing – Room 2 (Sara Klein)\n1:00  Managing Your Money – Room 1 (Omar Haddad)\n2:00  Hiring Your First Employee – Room 3 (Joan Price)\n\nTickets: $40 in advance, $55 at the door. Lunch is included."},
+   {type:'Email',title:"To: info@sbday.example\nFrom: Emily Stone",text:"Hello,\n\nI bought a ticket at the door on Saturday and enjoyed the event very much. The session at 11:00 was especially helpful, and I have already used some of the speaker's ideas for my flower shop.\n\nUnfortunately, I had to leave at noon, so I missed the talk by Mr. Haddad. Will a recording be available? If so, could you send me the link?\n\nThank you,\nEmily Stone"}],
+  vi:"Lịch Ngày Doanh nghiệp nhỏ: 9h khai mạc; 10h viết kế hoạch kinh doanh (Paul Ito); 11h tiếp thị trực tuyến (Sara Klein); 13h quản lý tiền (Omar Haddad); 14h tuyển nhân viên đầu tiên (Joan Price). Vé 40 đô la mua trước, 55 đô la mua tại cửa, gồm bữa trưa. — Email: Emily mua vé tại cửa và rất thích sự kiện. Phiên lúc 11h đặc biệt hữu ích, cô đã áp dụng cho tiệm hoa. Cô phải về lúc 12h nên bỏ lỡ phần của ông Haddad, và hỏi có bản ghi không.",
+  qs:[['cross',"How much did Ms. Stone pay for her ticket?",["$55","$40","$15","$95"],"Email: mua “at the door”. Lịch: “$55 at the door”. Phải nối hai văn bản."],
+   ['cross',"Whose session did Ms. Stone find especially helpful?",["Sara Klein's","Paul Ito's","Omar Haddad's","Joan Price's"],"Email: phiên lúc 11:00. Lịch: 11:00 là Sara Klein."],
+   ['cross',"What topic did Ms. Stone want to hear about but miss?",["Managing money","Online marketing","Hiring employees","Writing a business plan"],"Cô bỏ lỡ phần của Mr. Haddad → Managing Your Money."],
+   ['infer',"What is most likely true about Ms. Stone?",["She owns a business.","She is a speaker.","She lives near the Main Hall.","She works for Mr. Ito."],"“for my flower shop” → cô ấy có tiệm hoa."],
+   ['main',"Why did Ms. Stone write the e-mail?",["To request a recording","To ask for a refund","To offer to speak","To complain about lunch"],"“Will a recording be available? … could you send me the link?”"]]}
+];
